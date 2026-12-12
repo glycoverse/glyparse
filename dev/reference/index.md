@@ -26,6 +26,8 @@
   : Parse LINUCS Structures
 - [`parse_pglyco_struc()`](https://glycoverse.github.io/glyparse/dev/reference/parse_pglyco_struc.md)
   : Parse pGlyco Structures
+- [`parse_smiles()`](https://glycoverse.github.io/glyparse/dev/reference/parse_smiles.md)
+  : Parse Glycan SMILES
 - [`parse_strucgp_struc()`](https://glycoverse.github.io/glyparse/dev/reference/parse_strucgp_struc.md)
   : Parse StrucGP Structures
 - [`parse_wurcs()`](https://glycoverse.github.io/glyparse/dev/reference/parse_wurcs.md)
